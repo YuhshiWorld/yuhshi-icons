@@ -1,6 +1,6 @@
-# Yuhshi UI icons v1
+# YuhShi UI icons v1
 
-Interface icons for every Yuhshi surface (Android, iOS, web, Lite). Brand assets (logo, app icons) live at the repo root; these are the icons inside the app.
+Interface icons for every YuhShi surface (Android, iOS, web, Lite). Brand assets (logo, app icons) live at the repo root; these are the icons inside the app.
 
 ![Preview](preview.png)
 
@@ -11,11 +11,11 @@ Interface icons for every Yuhshi surface (Android, iOS, web, Lite). Brand assets
 | Grid | 24 × 24, live area 2–22 |
 | Stroke | 1.75, round caps, round joins |
 | Colour | `currentColor` only, so every icon follows the text or theme colour it sits in |
-| The dot | A filled dot is the Yuhshi "person" motif, echoing the emblem's head and the wordmark's i-dot (exchange, sky, mutual-yes, yuhshi) |
+| The dot | A filled dot is the YuhShi "person" motif, echoing the emblem's head and the wordmark's i-dot (exchange, sky, mutual-yes, yuhshi) |
 | Selected state | Tab icons have an `-active` version: the same outline plus a 16% tint fill. Render it in the brand colour (`theme.brand.text`) |
 | Faded parts | 35% opacity strokes show missing parts (weak-connection) |
 | RTL | `back` and `forward` mirror in right-to-left languages (`mirrorInRtl: true`) |
-| Never | Hearts, likes, follower counts, flames, crowns or trophies: Yuhshi has no popularity metrics |
+| Never | Hearts, likes, follower counts, flames, crowns or trophies: YuhShi has no popularity metrics |
 
 ## Sizes
 

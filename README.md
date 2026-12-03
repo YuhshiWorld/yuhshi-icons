@@ -1,4 +1,4 @@
-# Yuhshi platform brand assets
+# YuhShi platform brand assets
 
 Every file here is made from the approved master SVGs in `svg/`. Shapes, colours, letter spacing and the symbol-to-word spacing are identical in every file. Files only differ in size, background and format.
 

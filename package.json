@@ -2,7 +2,7 @@
   "name": "yuhshi-icons",
   "private": true,
   "version": "1.0.0",
-  "description": "Yuhshi brand assets and UI icons",
+  "description": "YuhShi brand assets and UI icons",
   "scripts": {
     "check:assets": "python3 scripts/check_assets.py",
     "typecheck": "tsc -p tsconfig.json",

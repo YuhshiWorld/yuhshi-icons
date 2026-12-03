@@ -1,10 +1,10 @@
-"""Yuhshi UI icon set v1 — source definitions.
+"""YuhShi UI icon set v1 — source definitions.
 
 Grid 24x24, live area 2-22, stroke 1.75, round caps and joins.
 Elements:
   ('s', d)      stroked path (currentColor)
   ('c', cx,cy,r) stroked circle
-  ('dot', cx,cy,r) filled dot (currentColor) — the Yuhshi "head" / i-dot motif
+  ('dot', cx,cy,r) filled dot (currentColor) — the YuhShi "head" / i-dot motif
   ('f', d)      filled shape (currentColor)
   ('t', d)      tint: filled currentColor at 16% opacity (active/selected state only)
   ('ts', d)     faded stroke at 35% opacity (e.g. missing signal bars)
@@ -32,6 +32,42 @@ ICONS = {
         ('c', 12, 8.5, 3.75), ('s', 'M4.75 20.5c.8-3.8 3.6-6 7.25-6s6.45 2.2 7.25 6')],
         'active': [('t', 'M12 4.75a3.75 3.75 0 1 1 0 7.5a3.75 3.75 0 1 1 0-7.5z'),
                    ('t', 'M4.75 20.5c.8-3.8 3.6-6 7.25-6s6.45 2.2 7.25 6z')]},
+
+    # The bottom bar's Home and the viewer's End set (owner, 2026-12-03).
+    'home': {'group': 'tabs', 'els': [
+        ('s', 'M4.75 10.25L12 4.25l7.25 6v8.5a1.5 1.5 0 0 1-1.5 1.5H14.5v-5.5h-5v5.5H6.25a1.5 1.5 0 0 1-1.5-1.5z')],
+        'active': [('t', 'M4.75 10.25L12 4.25l7.25 6v8.5a1.5 1.5 0 0 1-1.5 1.5H14.5v-5.5h-5v5.5H6.25a1.5 1.5 0 0 1-1.5-1.5z')]},
+    'end-set': {'group': 'tabs', 'els': [
+        ('s', 'M12 3.75a8.25 8.25 0 1 1 0 16.5a8.25 8.25 0 1 1 0-16.5z'), ('s', 'M9.25 9.25h5.5v5.5h-5.5z')],
+        'active': [('t', 'M9.25 9.25h5.5v5.5h-5.5z')]},
+    # The viewer's rail (owner, 2026-12-03, like the TikTok rail): solid glyphs drawn white over the video, no words.
+    'rail-react': {'group': 'rail', 'els': [
+        # A passport stamp: YuhShi's own reaction, pressed onto the video.
+        ('f', 'M12 2.75a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0-5.5z'), ('f', 'M10.6 8.25h2.8v3.75h-2.8z'),
+        ('f', 'M6.5 12h11a1.5 1.5 0 0 1 1.5 1.5v3.75H5V13.5A1.5 1.5 0 0 1 6.5 12z'), ('s', 'M5 20.5h14')]},
+    'rail-comments': {'group': 'rail', 'els': [
+        # Two voices meeting: a solid bubble in front of an open one, talk between countries.
+        ('s', 'M15.5 3.5h4A1.5 1.5 0 0 1 21 5v5a1.5 1.5 0 0 1-1.5 1.5'),
+        ('fe', 'M5 6.5h10A2 2 0 0 1 17 8.5v7a2 2 0 0 1-2 2H10.5L6.5 21v-3.5H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z'
+               'M7 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z'
+               'M10 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z'
+               'M13 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z')]},
+    'rail-share': {'group': 'rail', 'els': [
+        # Share out: the video's frame with a solid arrow leaving it for another platform.
+        ('s', 'M11 4.5H6.5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V13'),
+        ('f', 'M14.25 2.75h7v7l-2.6-2.6-5.2 5.2a1.25 1.25 0 0 1-1.8-1.8l5.2-5.2z')], 'rtl': True},
+    'rail-save': {'group': 'rail', 'els': [
+        # Save to phone: a solid phone with the arrow cut into it.
+        ('fe', 'M8 2.5h8A2.25 2.25 0 0 1 18.25 4.75v14.5A2.25 2.25 0 0 1 16 21.5H8a2.25 2.25 0 0 1-2.25-2.25V4.75A2.25 2.25 0 0 1 8 2.5z'
+               'M11.1 6.5v5.4H9.2L12 15.2l2.8-3.3h-1.9V6.5z'
+               'M10.5 18h3a.6.6 0 0 1 0 1.2h-3a.6.6 0 0 1 0-1.2z')]},
+    'rail-more': {'group': 'rail', 'els': [
+        # More: three stamps' worth of dots, the middle one the largest.
+        ('dot', 4.75, 12, 1.85), ('dot', 12, 12, 2.4), ('dot', 19.25, 12, 1.85)]},
+    'live': {'group': 'tabs', 'els': [
+        ('c', 12, 12, 2.25), ('s', 'M7.4 7.4a6.5 6.5 0 0 0 0 9.2'), ('s', 'M16.6 7.4a6.5 6.5 0 0 1 0 9.2'),
+        ('s', 'M4.6 4.6a10.5 10.5 0 0 0 0 14.8'), ('s', 'M19.4 4.6a10.5 10.5 0 0 1 0 14.8')],
+        'active': [('t', 'M12 9.75a2.25 2.25 0 1 1 0 4.5a2.25 2.25 0 1 1 0-4.5z')]},
 
     # ---------- Social core ----------
     'passport': {'group': 'social', 'els': [

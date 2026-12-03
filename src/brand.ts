@@ -1,4 +1,4 @@
-// Yuhshi brand module.
+// YuhShi brand module.
 // Code names the place a logo appears (a surface); this module picks the file.
 // File names follow the theme the logo sits on, not the logo's own colour:
 //   light = for light backgrounds (dark ink), dark = for dark backgrounds (white ink).

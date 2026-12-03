@@ -44,7 +44,7 @@ for i, n in enumerate([n for n in names if not n.endswith('-active')]):
     x = c * 32; y = y3 + 16 + r * 36
     strip.append(f'<svg x="{x}" y="{y}" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="color:#17192A" color="#17192A">{inner(n)}</svg>')
 H = y3 + 16 + 2 * 36 + 16
-head = (f'<text x="0" y="36" font-family="Figtree, sans-serif" font-size="24" font-weight="700" fill="#17192A">Yuhshi UI icons v1</text>'
+head = (f'<text x="0" y="36" font-family="Figtree, sans-serif" font-size="24" font-weight="700" fill="#17192A">YuhShi UI icons v1</text>'
         f'<text x="{W}" y="36" text-anchor="end" font-family="Figtree, sans-serif" font-size="13" fill="#555B6E">24 px grid · 1.75 stroke · round · dot = person · tint = selected</text>')
 doc = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 -4 {W} {H+4}">'
        f'<rect x="-40" y="-40" width="{W+80}" height="{H+80}" fill="#F6F7FB"/>{head}{"".join(p1)}{"".join(p2)}{"".join(strip)}</svg>')

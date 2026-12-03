@@ -19,7 +19,7 @@ for (const n of iconNames) {
   expect(existsSync(`ui/svg/${n}.svg`), `ui/svg/${n}.svg missing`);
   expect(e.svg.startsWith('<svg') && e.svg.includes('<title>'), `"${n}" must be an SVG with a <title>`);
   expect(e.svg.includes('stroke-width="1.75"'), `"${n}" must use the 1.75 stroke`);
-  expect(!forbidden.some((f) => n.includes(f)), `"${n}" is a popularity symbol; Yuhshi has none`);
+  expect(!forbidden.some((f) => n.includes(f)), `"${n}" is a popularity symbol; YuhShi has none`);
 }
 expect(icons.back.mirrorInRtl && icons.forward.mirrorInRtl, 'back/forward must mirror in RTL');
 expect(!icons.search.mirrorInRtl, 'search must not mirror');
